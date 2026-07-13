@@ -26,14 +26,13 @@ This project implements a Hash Table using AVL Trees for collision handling. Ins
 
 | Operation | Average Case | Worst Case |
 | --------- | ------------ | ---------- |
-| Search    | O(log α)     | O(log N)   |
-| Insert    | O(log α)     | O(log N)   |
-| Delete    | O(log α)     | O(log N)   |
+| Search    | O(1)         | O(log N)   |
+| Insert    | O(1)         | O(log N)   |
+| Delete    | O(1)         | O(log N)   |
 
 Where:
 
 * **N** = Total number of elements
-* **α** = Load factor (N / table_size)
 
 ## Advantages
 
